@@ -1,3 +1,20 @@
+# v2026.18
+
+- New: Accounting → Tax guessing. Try different owner pay, distributions, 401(k) and HSA savings and expenses for the year, and see the whole tax that comes with them (payroll, the company's, and each owner's own federal, state and local return) beside the actual figures. Optimize finds the lowest tax or the most take-home pay within your limits, and a printable plan says what to withhold, pay and send for the rest of the year.
+- An S corporation's Form 1120-S and each shareholder's K-1 are now worked out from your books and payroll, under Tax forms → 1120-S and K-1s, where you type in the few lines the books can't know, like depreciation. Georgia, Iowa and Utah S corporations are also reminded of their state returns.
+- A calculator with a paper tape you can search now opens beside every page (⌘J or Ctrl+J, or View → Calculator). It does exact money math, keeps notes, and lets you name a result to use on later lines.
+- You can withhold more federal or state income tax on a single payday, like when your accountant says to withhold $500 more, without changing anyone's W-4.
+- Budgets: step back or ahead a month at a time, click a budget's name to see its register with a running balance, start a plan on any date, make one budget for a group of categories, and remove budgets you no longer use.
+- File → New Window opens another window on the same company file, and a change in one shows in the others right away.
+- A payday in a year the app doesn't have tax tables for yet now uses last year's, with a warning, instead of being refused. When the new tables arrive, Run payroll shows what changed and offers to fix it on the next payday.
+- Register early for Social Security's new W-2 sign-in: the code comes by mail, and businesses that filed online before 7 November 2026 have to register again. Home and the W-2 filing steps remind you.
+- 2027 tax tables are in: federal withholding and limits, Maryland's new FAMLI contributions from 1 January, paid leave in Colorado and Washington, and unemployment in Oregon, Utah and Washington. State rules were also reviewed for Georgia, Utah, Arkansas, Delaware, Massachusetts, Kentucky and others.
+- For sole proprietors, the estimated tax reminder now shows the self-employment tax on the profit so far, what's been paid and a safe amount to pay each quarter, and Accounting has a card for your own return. Any business can now keep the 1099s it receives beside its sales.
+- Contractors' 1099s now include a copy for the state with the full TIN, can be made for 2025, and are asked about for rent and legal fees paid from Books. If it's too late to get the IRS's filing code, a company with fewer than 10 forms is told to file on paper.
+- Reconciling no longer dead-ends when an account is off but nothing is left to check off: it shows what changed since an earlier reconciliation and offers fixes right there.
+- Pages fit better at larger text sizes, faint text and notices are darker, tables hide columns that are empty on every row, and For the accountant is now called Accounting.
+- Smaller things: change the payee of many transactions at once, click through from the By payee report to the transactions, new company files go in a Carrots folder in Documents, and the accountant packet reads in a more useful order.
+
 # v2026.17
 
 - Books → Reports has a new By payee report that totals what you spent at each payee for any period, month by month if you like, and click an amount to see the transactions behind it. The reports are now listed down the left side, and their PDFs read like financial statements: dollar signs only at the top of each column and on totals, a dash for nothing, and the accountant packet rounded to the dollar (uncheck Round to the nearest dollar to keep cents).
