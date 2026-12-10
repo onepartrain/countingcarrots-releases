@@ -1,3 +1,12 @@
+# v2026.19
+
+- In Tax guessing, press What if? to try a change without touching your scenario, then keep it or throw it away. You can also see your scenarios side by side, with the lowest tax and highest take-home pay highlighted.
+- Tax guessing's plan for the rest of the year is now a short list of numbered steps to print and go over with your accountant. You can also see how much of the year's tax is paid and how much is left, and the tax withheld from pay now matches the pay stubs.
+- If your company starts paying pass-through entity tax late in Georgia, Iowa, Louisiana or North Carolina, Tax guessing says how much to pay on each date.
+- Connecticut is more accurate: CT Paid Leave when the company pays its employees' share or has a private plan, sick pay from an insurer on the W-2, and tax withheld from performers. S corporations and partnerships are also told about their yearly composite return.
+- Estimated tax reminders for Georgia, Iowa and Utah owners are clearer about when and how much to pay.
+- Click a result in the calculator to copy it.
+
 # v2026.18
 
 - New: Accounting → Tax guessing. Try different owner pay, distributions, 401(k) and HSA savings and expenses for the year, and see the whole tax that comes with them (payroll, the company's, and each owner's own federal, state and local return) beside the actual figures. Optimize finds the lowest tax or the most take-home pay within your limits, and a printable plan says what to withhold, pay and send for the rest of the year.
